@@ -14,7 +14,6 @@ public class RemoveDuplicate {
     static class LinkedList {
         Node head;
         Node tail;
-
         // Add Last
         public void addLast(int data) {
             Node newNode = new Node(data);
