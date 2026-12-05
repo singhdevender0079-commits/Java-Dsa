@@ -1,4 +1,4 @@
-package array;
+package array5;
 import java.util.*;
 public class linear_search {
     public static int linearSearch(int arr[],int key){
