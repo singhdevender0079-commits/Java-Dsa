@@ -17,12 +17,10 @@ if(start == 0){
 } else {
     sum = prefix[end] - prefix[start-1];
 }
-
 if (Max<sum) {
     Max=sum;
 }
     }
-
 }
 System.out.println(Max);
     }
