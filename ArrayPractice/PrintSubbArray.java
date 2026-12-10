@@ -13,8 +13,6 @@ public class PrintSubbArray {
                 System.out.print(arr[k]);
                 sum+=arr[k];
             }
-
-
             System.out.println("");
             }
         System.out.println(" ");
