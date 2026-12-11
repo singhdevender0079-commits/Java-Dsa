@@ -21,7 +21,7 @@ tail.next=newNode;
 tail=newNode;
     }
     public void show(){
-        Node temp=head;;
+        Node temp=head;
         if (head==null) {
             System.out.println("ll is empty");
         }
